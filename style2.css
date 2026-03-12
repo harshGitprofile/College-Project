@@ -1,0 +1,154 @@
+/*-----------Styling to Map--------*/
+
+
+* {
+
+    margin: 0;
+    zoom:0.5;
+    margin-top:35px;
+
+}
+
+
+
+
+svg text{
+
+      fill: white;
+      font-size: 45px;
+      font-weight: bold;
+
+    }
+
+
+body{
+
+    background-color: rgb(245, 245, 245);
+    color: white;
+
+    
+}
+
+#MAP {
+
+  transform: scale(1.5);  /* 1.5 = 150% larger */
+  transform-origin: center center; /* scale from the center */
+
+}
+
+
+svg path{
+    fill:rgb(215, 202, 132);
+    stroke: #a5a166;
+    stroke-width:3;
+}
+
+svg path:hover{
+    fill: #006284;
+    transition: 0.6s;
+    cursor: pointer;
+}
+
+
+ #Patna:hover {
+    fill: rgb(56, 90, 191); 
+    /* color on hover */
+}
+
+#Patna{
+    color:white;
+}
+
+
+
+#Araria:hover
+ { 
+    fill: rgb(255, 99, 71);
+ }       /* Tomato */
+
+
+#Arwal:hover { 
+    fill: rgb(60, 179, 113);
+  
+    transform: scale(1.05); /* optional subtle zoom */
+
+
+ }      /* MediumSeaGreen */
+#Aurangabad:hover { fill: rgb(65, 105, 225); } /* RoyalBlue */
+#Banka:hover { fill: rgb(255, 140, 0); }      /* DarkOrange */
+#Begusarai:hover { fill: rgb(238, 130, 238); } /* Violet */
+#Bhagalpur:hover { fill: rgb(255, 215, 0); }   /* Gold */
+#Bhojpur:hover { fill: rgb(0, 206, 209); }    /* DarkTurquoise */
+#Buxar:hover { fill: rgb(199, 21, 133); }     /* MediumVioletRed */
+#Darbhanga:hover { fill: rgb(100, 149, 237); } /* CornflowerBlue */
+#East\ Champaran:hover { fill: rgb(152, 251, 152); } /* PaleGreen */
+#Gaya:hover { fill: rgb(255, 69, 0); }        /* OrangeRed */
+#Gopalganj:hover { fill: rgb(106, 90, 205); } /* SlateBlue */
+#Jamui:hover { fill: rgb(255, 182, 193); }    /* LightPink */
+#Jehanabad:hover { fill: rgb(240, 230, 140); } /* Khaki */
+#Kaimur:hover { fill: rgb(32, 178, 170); }    /* LightSeaGreen */
+#Katihar:hover { fill: rgb(255, 105, 180); }  /* HotPink */
+#Khagaria:hover { fill: rgb(0, 191, 255); }   /* DeepSkyBlue */
+#Kishanganj:hover { fill: rgb(173, 255, 47); } /* GreenYellow */
+#Lakhisarai:hover { fill: rgb(255, 160, 122); } /* LightSalmon */
+#Madhepura:hover { fill: rgb(138, 43, 226); } /* BlueViolet */
+#Madhubani:hover { fill: rgb(255, 20, 147); } /* DeepPink */
+#Munger:hover { fill: rgb(135, 206, 235); }   /* SkyBlue */
+#Muzaffarpur:hover { fill: rgb(255, 99, 132); } /* LightCoral */
+#Nalanda:hover { fill: rgb(60, 179, 113); }   /* MediumSeaGreen */
+#Nawada:hover { fill: rgb(255, 215, 0); }     /* Gold */
+#Purnia:hover { fill: rgb(0, 206, 209); }     /* DarkTurquoise */
+#Rohtas:hover { fill: rgb(199, 21, 133); }    /* MediumVioletRed */
+#Saharsa:hover { fill: rgb(255, 140, 0); }    /* DarkOrange */
+#Samastipur:hover { fill: rgb(100, 149, 237); } /* CornflowerBlue */
+#Saran:hover { fill: rgb(238, 130, 238); }    /* Violet */
+#Sheikhpura:hover { fill: rgb(255, 69, 0); }  /* OrangeRed */
+#Sheohar:hover { fill: rgb(106, 90, 205); }   /* SlateBlue */
+#Sitamarhi:hover { fill: rgb(255, 182, 193); } /* LightPink */
+#Siwan:hover { fill: rgb(240, 230, 140); }    /* Khaki */
+#Supaul:hover { fill: rgb(32, 178, 170); }    /* LightSeaGreen */
+#Vaishali:hover { fill: rgb(255, 105, 180); } /* HotPink */
+#West\ Champaran:hover { fill: rgb(0, 191, 255); } /* DeepSkyBlue */
+
+
+
+
+@media (max-width: 480px) {
+
+* {
+    margin-left: 60px;
+    margin-right:75px;
+    zoom: 0.5;
+    margin-top: 30px;
+}
+
+
+
+
+
+
+
+
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
