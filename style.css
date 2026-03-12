@@ -1,0 +1,1171 @@
+
+@import url('https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+*
+{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:'Gill Sans', 'Gill Sans MT',Calibri, 'Trebuchet MS', sans-serif;
+}
+
+
+.icon i {
+  font-size: 30px; /* increase/decrease as you like */
+  margin: 10px;    /* space between icons */
+  transition: transform 0.3s ease;
+}
+
+.icon i:hover {
+  transform: scale(1.3); /* enlarge slightly on hover */
+}
+
+
+/* .cursor {
+  box-shadow: 0 0 10px rgba(0, 150, 255, 0.8);
+  transition: transform 0.1s ease, width 0.2s, height 0.2s;
+} */
+
+
+h1
+{
+    font-size: 50px;
+    line-height: 64px;
+    color: #222;
+
+}
+
+h2
+{
+    font-size: 46px;
+    line-height: 54px;
+    color: #222;
+    
+}
+
+h4{
+    font-size: 20px;
+    color: #222;
+}
+
+h6
+{
+    font-weight: 700;
+    font-size: 12px;
+}
+
+p
+{
+    font-size: 16px;
+    color:#465b52;
+    margin:15px 0 20px 0;
+}
+
+.section-p1
+{
+    padding :40px 80px;
+}
+
+body
+{
+    width:100%;
+}
+
+/* ...existing code... */
+#header {
+    display: flex;
+    align-items: center;
+    padding: 20px 40px;
+    position: relative;
+    background: #fff;
+}
+
+.logo {
+    width: 60px;
+    height: auto;
+    object-fit: contain;
+    cursor: pointer;
+    display: block;
+    margin:0;
+    padding:0; 
+    /* Ensures logo stays at top left */
+    
+}
+/* ...existing code... */
+
+#header
+{
+    display: flex; /* */
+    align-items: center;
+    justify-content: space-between;
+    padding:20px 80px;
+    background: #E3E6F3;
+    box-shadow:0 5px 15px rgba(0, 0, 0, 0.06);
+    z-index: 999;
+    position: sticky;
+    top: 0;
+    left: 0;
+
+
+    
+}
+
+#navbar
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+
+
+
+
+
+
+#navbar li
+{
+    list-style: none;
+    padding:0 20px;/*top,botton 0 ,,,left,right 20px*/
+
+
+}
+
+#navbar li a
+{
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600px;
+    color:#1a1a1a;
+    transition: 0.4s ease;
+    
+}
+
+
+
+#navbar li a:hover,
+#navbar li a.active /* active page with uniq color */
+{
+    color:#088178;
+
+
+}
+
+#mobile
+{
+    display: none;
+    align-items: center;
+    
+}
+
+#close
+{
+    display: none;
+}
+
+
+
+
+
+
+#hero
+{
+    background-image: url("image/bodhitemple.png");
+    height:90vh;
+    width: 100%;
+    background-size: cover;
+    background-position: top 25% right 0%;
+    padding:0 80px;
+    display :flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    padding-top: 40px;
+
+
+}
+
+#hero h4
+{
+     padding-bottom: 15px;
+}
+
+#hero h1
+{
+     color:#088178;
+     
+}
+
+#hero p
+{
+     color:rgb(0, 0, 0);
+     font-size: x-large;
+}
+#hero h4,
+#hero h2,
+#hero h1 {
+    position: relative;
+    top: -3cm;
+    /* font-family: Open Sans; */
+    font-family: 'Open Sans', sans-serif;
+}
+
+.imagee
+{
+
+    height: 130px;
+    object-fit: cover;
+    border-radius: 15px;
+
+    
+}
+
+#feature .fe-box
+{
+    width: 220px;
+    height: 220px;
+    text-align: center;
+    padding: 25px 15px;
+    border: 1px solid #cce7d0;
+    border-radius: 10px;
+    margin: 15px 0;
+    overflow: hidden;
+    background-color: rgb(199, 217, 217);
+
+
+
+}
+
+#feature .fe-box h6 {
+    font-size: 16px;
+    margin-top: 10px;
+    word-break: break-word;
+    white-space: normal;
+    overflow-wrap: break-word;
+    width: 100%;
+    text-align: center;
+}
+/* ...existing code... */
+
+#feature .fe-box:hover
+{
+     box-shadow: 10px 10px 54px rgba(23, 14, 190, 0.1);
+
+
+}
+
+#feature .fe-box h6 
+{
+    padding: 9px 8px 6px 8px;
+    line-height: 1;
+    border-radius: 4px;
+    color: #088178;
+    background-color: #fddde4;
+}
+
+#feature .fe-box img
+{
+    width:100%;
+    margin-bottom: 10px;
+
+}
+
+
+#feature
+{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+
+}
+
+
+#feature .fe-box:nth-child(2) h6
+{
+    background-color: rgb(211, 167, 136);
+}
+
+#feature .fe-box:nth-child(3) h6
+{
+    background-color: rgb(201, 132, 191);
+}
+
+#feature .fe-box:nth-child(4) h6
+{
+    background-color: rgb(147, 138, 131);
+}
+
+#feature .fe-box:nth-child(5) h6
+{
+    background-color: rgb(175, 181, 128);
+}
+
+#feature .fe-box:nth-child(6) h6
+{
+    background-color: rgb(152, 124, 188);
+}
+
+
+#product1 {
+    text-align: center;
+}
+
+#product1 .pro
+{
+     width:25px;
+     min-width: 300px;
+     padding: 23px 32px;
+     border: 2px solid #B5C18C;
+     border-radius: 25px;
+     background: linear-gradient(to right, #e0f7fa, #f1f8e9);
+     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15), 
+            0 0 20px rgba(173, 216, 230, 0.6);
+
+     margin: 15px 0;
+     transition: 0.2s ease;
+
+}
+
+#product1 .pro img
+{
+    width: 100%;
+    border-radius: 20px;
+}
+
+#product1 .pro:hover
+{
+    box-shadow: 20px 20px 30px rgba(0, 0, 0, 0.06);
+}
+
+#product1 .pro .des
+{
+  text-align:start;
+  padding: 10px 0;
+}
+
+#product1 .pro .des span
+{
+    color:#0d0f6f;
+    font-size: 20px;
+    font-style: bold;
+
+}
+
+#product1  .pro-container
+{
+    display: flex;
+    justify-content: space-between;
+    padding-top: 20px;
+    flex-wrap: wrap;
+   
+}
+
+.welcomename{
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size:20px;
+    color: #fff;
+    margin-left:10px;
+    
+    
+}
+
+
+footer
+{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    background-color: hsla(210,100%,50%,0.4);
+    border-radius: 20px;
+    font-size: 25px;
+}
+
+footer .col
+{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;/*arrange elements vertical if column */
+    margin-bottom: 20px;
+}
+
+footer h4
+{
+    font-size: 14px;
+    padding-bottom: 20px;
+
+}
+
+footer p{
+    font-size: 13px;
+    margin: 0 0 8px 0;
+}
+
+footer a{
+    font-size: 13px;
+    text-decoration: none;
+    color:#222;
+    margin-bottom:10px;
+}
+
+footer a:hover{
+    color: brown;
+    transition: 0.3s;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+#followus{
+    padding-top: 1rem;
+}
+
+#copywright{
+    margin-top: 10rem;
+    margin-right: 29rem;
+    font-weight: bold;
+    
+    
+} 
+
+
+/*media queery for tablet similar devices */
+
+ @media (max-width: 799px) {
+
+    .section-p1{
+        padding: 40px 40px;
+       }
+       
+   #navbar {
+       flex-direction: column;
+       align-items: flex-start;
+       display: flex;
+       justify-content: flex-start;  
+       position: fixed;
+       top: 0;
+       right: -300px;
+       height: 100vh;
+       width: 300px; 
+       background-color: #E3E6F3;
+       box-shadow: 0 40px 60px rgba(0, 0, 0, 0.1);
+       padding:80px 0 0 10px;
+       transition: 0.3s;
+    }
+
+    #navbar li {
+       margin-bottom: 30px;
+    }
+
+
+    #navbar.active {
+         right: 0;
+    }
+
+
+    #mobile {
+
+        display: flex;
+        align-items: center;
+    }
+
+    #close
+    {
+        display:initial;/*This line makes the element visible
+         if it was previously hidden.*/
+         position: absolute;
+        top: 30px;
+        left: 30px;
+        font-size: 20px;
+        color: #222;
+
+    }
+
+    #hero{
+        height: 70vh;
+        padding: 0 80px;
+        background-position: top 30% right 30%;
+    }
+
+    #features{
+        justify-content: center;
+    }
+
+   #feature.fe-box{ 
+    margin: 15px 15px;
+
+   }
+  
+} 
+/*            XXX               */
+
+/* ... existing code ... */
+
+ 
+
+
+
+/* media query for mobile-similar smaller screen devices */
+
+/* media query for mobile-similar smaller screen devices */
+
+#page-header
+{
+    background-image: url("image/bodhitemple.png");
+    height:90vh;
+    width: 100%;
+    background-size: cover;
+    color: #088178;
+    background-position: top 25% right 0%;
+    padding:0 80px;
+    display :flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    padding-top: 40px;
+
+
+}
+
+#district {
+    display: inline-block;
+    color: #088178;
+    padding: 10px 20px;
+    background-color: #e0f7fa;
+    border: 0px solid #088178;
+    border-radius: 10px;
+    margin-top: 15px;
+    text-align: center;
+    font-weight: bold;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    justify-content: center;
+    display: flex;
+}
+
+
+/* css for one district of onetemp */
+
+
+#prodetails .single-pro-image{
+    border-radius: 2px;
+    width: 40%;
+    margin-right: 50px;
+    padding-left: 10px;
+    background-size: cover;
+    
+}
+
+/* #prodetails .single-pro-image img {
+    border-radius: 2px;
+}
+
+.small-image-group img {
+    border-radius: 2px;
+} */
+
+.single-pro-image img,
+.small-img-group img {
+    border-radius: 13px;
+}
+
+
+
+.small-img-group{
+    display: flex;
+    justify-content:space-between;
+    padding-top: 5px;
+    border-radius: 2px;
+}
+
+
+.small-img-col
+{
+    flex-basis: 24%;
+    cursor: pointer;
+    background-size: cover;                 
+             
+  
+
+}
+
+#prodetails{
+    display: flex;
+    padding-left: 10px;
+    border-radius: 10px;
+    
+}
+
+#prodetails .single-pro-details{
+    width: 50%;
+    padding-top: 30px; 
+}
+
+
+#prodetails .single-pro-details h2{
+    font-size: 26px;
+}
+
+.single-pro-details span{
+    font-size:20px;
+    text-align:justify;
+    line-height: 30px;
+    
+    
+    
+}
+
+.dis-name
+{
+    padding-left:20px;
+    font-size: 30px;
+    background-color:#107896;
+    color:white;
+    position:sticky;
+}
+
+
+/* blog page styling */
+/* page header is also defined at line 557 */
+
+.blog-header{
+
+    background-image:url("image/blog.front.png");
+    color: #088178;
+    margin-top:20px;
+    background-size: cover;
+    background-position: center top;
+    background-repeat: no-repeat;
+    height: 30px; /* Adjust this value as needed */
+    padding-top: 20px;
+    box-sizing: border-box;
+    
+
+}
+
+#blog{
+    background-image: url(image/blog.png);
+    margin-top: 20px;
+    height: 31vh;
+    padding-top: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    display: flex;
+    background-repeat: no-repeat;
+    background-color: #F5F3E7;
+    align-items: center;      /* Vertically center content */
+    justify-content: center;  /* Horizontally center content */
+    min-width: 0;             /* Prevent overflow */
+    box-sizing: border-box;
+    
+}
+
+
+
+#blog h2
+{
+    font-size: 4vw;           /* Responsive font size */
+    color: #088178;
+    margin: 0;                /* Remove fixed margins */
+    text-align: center;
+    width: 100%;
+    max-width: 700px;
+    word-break: break-word;
+     
+}
+
+
+
+
+#blogg
+{
+    padding: 40px 20px 0 20px; /* Reduced padding for better fit */
+    max-width: 1200px;          /* Limit max width for large screens */
+    margin: 0 auto;             /* Center the section */
+    box-sizing: border-box;
+    
+
+}
+
+#blogg .blog-box{
+    display: flex;
+    align-items: flex-start;
+    width: 100%;
+    gap: 30px;                  /* Space between image and details */
+    flex-wrap: wrap;  
+    padding-bottom: 90px;          /* Allow wrapping on smaller screens */
+}
+
+
+
+#blogg .blog-img{
+    width: 350px;               /* Fixed width for image container */
+    min-width: 220px;
+    max-width: 100%;
+    margin-right: 0;
+    flex: 0 0 350px;            /* Prevent shrinking below 350px */
+}
+
+
+
+#blogg img{
+    width: 100%;
+    height: 220px;;
+    border-radius: 12px;
+    display: block;
+    
+
+}
+
+
+.blog-details {
+    flex: 1 1 300px;            /* Take remaining space, min 300px */
+    min-width: 220px;
+    max-width: 100%;
+    box-sizing: border-box;
+    padding: 10px 0;
+}
+
+.blog-details h4 {
+    font-size: 30px;
+    margin-bottom: 10px;
+    color: #06496d;
+}
+
+.blog-details p {
+    font-size: 16px;
+    color: #000000;
+    margin-bottom: 12px;
+}
+
+.blog-details a {
+    text-decoration: none;
+    color: #000000;
+    font-weight: bold;
+    transition:color 0.3s ease;
+}
+
+#blogg .blog-details a:hover {
+    color: #0a4a85;
+    text-decoration: underline;
+}
+
+
+/* css for conatact page */
+
+#contact{
+    background-image: url(image/contus.png);
+    margin-top: 20px;
+    height: 31vh;
+    padding-top: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    display: flex;
+    background-repeat:no-repeat;
+    padding-left:25px;
+  
+}
+
+#contact h2
+{
+    color:white;
+}
+
+#contact p
+{
+    font-size:20px;
+}
+
+#contact-details
+{
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+#contact-details .details{
+    width:40%;
+    
+}
+
+#contact-details .details span,
+#form-details form span{
+    font-size:14px;
+
+}
+
+
+#contact-details .details h2,
+#form-details form h2 {
+    font-size:26px;
+    line-height:35px;
+    padding:20px 0px;
+
+}
+
+#contact-details .details li{
+    list-style:none;
+    display:flex;
+    padding:10px 0;
+
+
+}
+
+#contact-details .details li i{
+    font-size:14px;
+    padding-right:22px;
+
+}
+
+#contact-details .details li p{
+    margin: 0;
+    font-size: 14px;
+
+}
+
+#contact-details .map{
+    width: 55%;
+    height: 400px;
+}
+
+#contact-details .map iframe{
+    border-radius: 30px;
+    width: 100%;
+    height: 100%;
+}
+
+#form-details form {
+    width: 65%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+#form-details form input,
+#form-details form textarea {
+    width: 100%;
+    padding: 12px 15px;
+    outline: none;
+    margin-bottom: 20px;
+    border: 2px solid #e1e1e1;
+    border-radius: 5px;
+  
+
+}
+
+#form-details form input:hover{
+     transform: translateY(-3px) scale(1.05);
+      transition: all 0.3s ease;
+
+}
+
+#form-details form textarea:hover{
+
+     transform: translateY(-3px) scale(1.05);
+      transition: all 0.3s ease;
+
+}
+
+#button123 {
+    
+    padding: 12px;
+    border-radius :10px;
+    background-color:#088178;
+    border: 2px solid #e1e1e1;
+    color:#fff;
+    box-shadow: 0 4px 6px rgba(11, 132, 156, 0.1);
+    cursor: pointer;
+    
+}
+
+#button123:hover{
+   transform: translateY(-3px) scale(1.05);
+    transition: all 0.3s ease;
+}
+
+#form-details{
+    display: flex;
+    justify-content: space-between;
+    margin: 30px;
+    padding: 80px;
+    border: 1px solid #e1e1e1;
+    border-radius:15px;
+}
+
+#form-details:hover
+{
+     transition: border-color 0.3s ease;
+    border: 2px solid #dfbfac;
+}
+
+
+
+#About
+{
+    padding-left:8rem;
+    padding-bottom:2rem;
+    padding-top:3rem;
+    /* border: 2px solid #e1e1e1; */
+    border-radius:20px;
+    /* margin-bottom:20px; */
+    display:flex;
+    
+
+}
+
+#About img{
+    height:12cm;
+    border-radius:20px;
+}
+
+#Aboutus.About p{
+    display:block;
+}
+
+#contentt{
+    padding-left:30px;
+}
+
+
+.para{
+    line-height:1.8;
+    word-spacing:3px;
+}
+
+#joinus{
+    background-color:white;
+    margin-top:5rem;
+    margin-left:39%;
+    margin-right:30%;
+    margin-bottom:3rem;
+    /* margin: 0 auto;  */
+    border-radius:10px;
+    height:10rem;
+    width:50%;
+    line-height:0.4;
+
+
+}
+#joinus span{
+    font-style:bold;
+    font-size:30px;
+    padding-left:15px;
+}
+
+#joinus .p1{
+    padding-left:30px;
+
+}
+
+#joinus .p2{
+    padding-left:40px;
+}
+
+#button1234{
+    padding: 12px;
+    border-radius :25px;
+    background-color:#088178;
+    border: 2px solid #e1e1e1;
+    color:#fff;
+    box-shadow: 0 4px 6px rgba(11, 132, 156, 0.1);
+    cursor: pointer;
+    margin-top:1rem;
+    margin-left:9rem;
+
+    
+}
+
+#button1234:hover{
+   transform: translateY(-3px) scale(1.05);
+    transition: all 0.3s ease;
+}
+
+
+#map-show{
+
+    color:white;
+    
+}
+
+.fe-box {
+    border: 2px solid transparent;
+    transition: border-color 0.3s ease, transform 0.4s ease;
+    border-radius: 10px; /* optional, looks cleaner */
+}
+
+.fe-box:hover {
+    border-color: #dfbfac;
+    transform: scale(1.05); /* optional subtle zoom */
+}
+
+/* Extra content visibility for blog Continue Reading */
+
+
+
+.show-less {
+    display: inline-block;
+    margin-top: 10px;
+    font-size: 18px;
+    color: #000;
+    font-weight: bold;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.invisible {
+    display: none;
+}
+
+.visible {
+    display: block;
+    margin-top: 10px;
+}
+
+
+.show-less:hover {
+    color: #0a4a85;
+    text-decoration: underline;
+}
+
+.blog-head {
+    background-color: #81cae5;         /* soft blue background */
+    padding: 10px 20px;                /* shorthand for top/bottom + left/right */
+    border-radius: 10px;               /* rounded corners */
+    width:auto;                      /* fixed width */
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;                 /* stronger text */
+    color: #08151b;                    /* dark text for contrast */
+    text-align: center;                /* center the text */
+    box-shadow: 10px 40px 60px rgba(15, 127, 218, 0.1); /* subtle shadow */
+    transition: all 0.3s ease-in-out;  /* smooth animations */
+}
+
+
+
+/* jjjjjjjjjjjjjjjjjjjjjjjjjjjjjjj */
+
+.container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top:50px;
+    padding-bottom:50px;
+}
+
+.login-box {
+    width: 380px;
+    padding: 40px;
+    border-radius: 20px;
+    background: rgba(211, 81, 81, 0.25);
+    backdrop-filter: blur(25px);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+.login-box .icon {
+    width: 50px;
+    height: 50px;
+    margin: 0 auto 20px;
+    background: rgba(255,255,255,0.4);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+}
+
+h2 {
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    font-size: 13px;
+    color: #444;
+    margin-bottom: 25px;
+}
+
+.input-box {
+    margin-bottom: 15px;
+}
+
+.input-box input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    background: rgba(255,255,255,0.6);
+}
+
+.forgot {
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+
+}
+
+
+
+.forgot a {
+    font-size: 12px;
+    text-decoration: none;
+    color: #333;
+}
+
+.btn {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    background: linear-gradient(to right, #000000, #434343);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    opacity: 0.9;
+}
+
+.divider {
+    margin: 25px 0 15px;
+    font-size: 13px;
+    color: #555;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: space-between;
+}
+
+.social-icons button {
+    width: 30%;
+    padding: 8px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    background: rgba(255,255,255,0.6);
+    font-size: 16px;
+}
+
+
+
+/* jjjjjjjjjjjjjjjjjjjjjjjjjjjjjjj */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
